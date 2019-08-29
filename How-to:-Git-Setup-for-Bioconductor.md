@@ -18,6 +18,7 @@ From git.bioconductor.org:packages/aroma.light
 
 $ git checkout -b bioc-devel --track bioc/master
 $ git push origin bioc-devel
+$ git push bioc HEAD:master
 ```
 
 # Regularly
